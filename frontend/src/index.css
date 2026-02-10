@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global dark theme base with high contrast inputs */
+:root { color-scheme: dark; }
+body { background-color: #0f172a; color: #ffffff; }
+input, select, textarea {
+  color: #0f172a;            /* dark text for readability on white bg */
+  background-color: #ffffff; /* white inputs on dark page */
+}
+input::placeholder, textarea::placeholder {
+  color: #64748b;            /* slate-500 for placeholder visibility */
+}
+button {
+  color: #ffffff;
+}
